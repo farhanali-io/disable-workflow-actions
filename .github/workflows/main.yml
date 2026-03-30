@@ -9,5 +9,5 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: stopping workflow
-        run: "disabled workflow"
+    - name: stopping workflow
+      run: "disabled workflow"
