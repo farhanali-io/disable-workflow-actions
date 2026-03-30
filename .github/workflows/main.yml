@@ -1,0 +1,13 @@
+name: Farhan Ali
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  disable-workflow:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: stopping workflow
+        run: "disabled workflow"
