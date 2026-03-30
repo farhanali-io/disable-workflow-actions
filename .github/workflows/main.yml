@@ -10,4 +10,4 @@ jobs:
 
    steps:
      - name: disabling workflow
-       run: echo "disabled workflow actions"
+       run: echo "disabled workflow actions yet"
